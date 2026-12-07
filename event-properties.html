@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>krismus hatstikidee!</button>
+    <p id="log"></p>
+    <script>
+        let button = document.querySelector('button');
+        let log = document.querySelector('#log')
+
+        button.addEventListener('click', textBtn);
+
+        function textBtn(event){
+            console.log(event)
+        }
+
+    </script>
+</body>
+</html>
