@@ -6,16 +6,14 @@
     <title>Document</title>
 </head>
 <body>
-    <button>krismus hatstikidee!</button>
-    <p id="log"></p>
+    <button class="keydownBtn">krismus hatstikidee!</button>
     <script>
-        let button = document.querySelector('button');
-        let log = document.querySelector('#log')
+        let button = document.querySelector('.keydownBtn');
 
-        button.addEventListener('click', textBtn);
+        button.addEventListener('keydown', textBtn);
 
         function textBtn(event){
-            console.log(event)
+            console.log(event.code)
         }
 
     </script>
