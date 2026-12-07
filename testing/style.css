@@ -1,0 +1,8 @@
+ul{
+    display: flex;
+    opacity: 0;
+}
+
+ul.show{
+    opacity: 1;
+}
