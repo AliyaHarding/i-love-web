@@ -8,12 +8,12 @@
 <body>
     <button class="keydownBtn">krismus hatstikidee!</button>
     <script>
-        let button = document.querySelector('.keydownBtn');
+        let button = document.querySelector('.keydownBtn')
 
-        button.addEventListener('keydown', textBtn);
+        window.addEventListener('keydown', textBtn)
 
         function textBtn(event){
-            console.log(event.code)
+            console.log(event.key)
         }
 
     </script>
